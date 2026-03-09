@@ -1,5 +1,7 @@
 # Sovereign AI Hub: Gemini & Jules Dashboard
 
+[Come check out the live demo here!](https://youtube.com/demo-video)
+
 Sovereign AI Hub is a one-of-a-kind, local-first GUI dashboard designed to unify AI models and CLI automation. Currently the only interface specifically built to harness the power of Google's newest Gemini and Jules CLI ecosystems.
 
 ---
